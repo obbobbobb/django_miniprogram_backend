@@ -60,8 +60,8 @@ def wx_login(request):
 
     try:
         # 微信登录凭证校验接口配置
-        appid = "wxcd982df5e667e3d2"  # 请替换为实际的小程序appid
-        secret = "fbc03956afb50db3aabf6766e9317223"  # 请替换为实际的小程序secret
+        appid = ""  # 请替换为实际的小程序appid
+        secret = ""  # 请替换为实际的小程序secret
 
         # 调用微信接口获取openid和session_key
         wx_url = f"https://api.weixin.qq.com/sns/jscode2session"
