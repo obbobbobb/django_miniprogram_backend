@@ -1,0 +1,26 @@
+Django==4.2.7
+PyJWT==2.9.0
+PyMySQL	==1.1.1
+PyYAML==6.0.2
+asgiref==3.8.1
+certifi==2025.8.3
+charset-normalizer==3.4.3
+django-cors-headers==4.3.1
+django-filter==23.5
+django-simpleui==2025.1.13
+djangorestframework==3.14.0
+djangorestframework_simplejwt==5.5.0
+drf-yasg==1.21.7
+idna==3.1
+inflection==0.5.1
+packaging==25
+pillow==11.3.0
+pip==24.3.1
+python-dotenv==1.0.0
+pytz==2025.2
+requests==2.32.5
+setuptools==80.0.1
+sqlparse==0.5.3
+tzdata==2025.2
+uritemplate==4.2.0
+urllib3==2.5.0
